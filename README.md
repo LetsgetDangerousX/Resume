@@ -21,5 +21,3 @@ Recruiters can ask about skills, projects, research, education, and contact deta
 ## Built with
 
 Plain HTML, CSS, and JavaScript in a single file (`index.html`), with no build step and no dependencies beyond Google Fonts. It includes light and dark mode, a mobile layout, and print styles.
-
-`Resume.html` is the original HTML resume this project started from.
