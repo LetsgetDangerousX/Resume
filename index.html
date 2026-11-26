@@ -320,7 +320,7 @@ function renderResume(roleKey){
     <section aria-labelledby="h-res"><h2 id="h-res">Research</h2>
       <article class="entry" id="src-research">
         <h3>${esc(EXPERIENCE.research.title)}</h3>
-        <p class="meta">${esc(EXPERIENCE.research.org)}</p>
+        <p class="meta">${esc(EXPERIENCE.research.org)} <a href="https://github.com/LetsgetDangerousX/AgenticAIDev" target="_blank" rel="noopener">Code on GitHub</a></p>
         <ul>${EXPERIENCE.research.bullets.map(b => `<li>${esc(b)}</li>`).join("")}</ul>
       </article></section>
     <section aria-labelledby="h-earlier" id="src-earlier" class="entry"><h2 id="h-earlier">Earlier experience</h2>
@@ -353,7 +353,7 @@ const KB = [
   { k:["llm","llms","gpt","openai","agent","agents","agentic","generative","genai","gen ai","prompt","prompts","multi-agent"],
     a:"Amber built a Python multi-agent system on the OpenAI API (GPT-4) with Planner, Programmer, and Reviewer agents, and cached its outputs so every experimental run is reproducible. In her annotation work she evaluates generative AI outputs against structured criteria every day.", s:["research","annotation"] },
   { k:["research","publication","paper","professor","ortega","study","lab","academic","phd","co-author","coauthor"],
-    a:"For her graduate research project in CS 567 with Dr. Francisco Ortega at Colorado State University, Amber studies layered agentic AI workflows for human-centric software development. She built the GPT-4 multi-agent system and a WebXR interface for it, and designed the user study; the IRB protocol has been submitted.", s:["research"] },
+    a:"For her graduate research project in CS 567 with Dr. Francisco Ortega at Colorado State University, Amber studies layered agentic AI workflows for human-centric software development. She built the GPT-4 multi-agent system and a WebXR interface for it, and designed the user study; the IRB protocol has been submitted.", s:["research"], url:"https://github.com/LetsgetDangerousX/AgenticAIDev" },
   { k:["experiment","experiments","a/b testing","ab testing","a/b","ab test","metric","metrics","hypothesis","statistics","statistical","user study","trust","over-reliance","workload"],
     a:"Amber designed a 3×2 within-subjects experiment (agent workflow × 2D vs. XR display) that uses hidden tests with seeded failures to measure decision accuracy, over-reliance, trust, and workload. Her evaluation toolkit includes metric definition, NASA-TLX, and SUS.", s:["research","skills"] },
   { k:["pytorch","tensorflow","scikit","sklearn","hugging","model","models","machine learning","ml","deep learning","neural","train","training"],
