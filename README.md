@@ -2,7 +2,7 @@
 
 A one-page interactive resume with three role views and a built-in Q&A assistant for recruiters.
 
-**Live site:** https://letsgetdangerousx.github.io/Resume/
+**Live site:** https://resume.ampersite.com/
 
 ## Role views
 
@@ -10,9 +10,9 @@ Each view reorders the resume and changes the headline and summary.
 
 | Role | Link |
 |---|---|
-| AI Engineer | https://letsgetdangerousx.github.io/Resume/#ml |
-| Data Scientist | https://letsgetdangerousx.github.io/Resume/#data |
-| AI Research | https://letsgetdangerousx.github.io/Resume/#research |
+| AI Engineer | https://resume.ampersite.com/#ml |
+| Data Scientist | https://resume.ampersite.com/#data |
+| AI Research | https://resume.ampersite.com/#research |
 
 ## Q&A assistant
 
