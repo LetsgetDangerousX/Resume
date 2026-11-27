@@ -1,23 +1,17 @@
-# Amber Ferrell, Interactive Resume
+# Amber Ferrell · Interactive Resume
 
-A one-page interactive resume with three role views and a built-in Q&A assistant for recruiters.
+AI engineer, researcher, and data scientist. One-page resume site with projects, research, and an assistant that answers questions from the resume.
 
 **Live site:** https://resume.ampersite.com/
 
-## Role views
+## What's on it
 
-Each view reorders the resume and changes the headline and summary.
-
-| Role | Link |
-|---|---|
-| AI Engineer | https://resume.ampersite.com/#ml |
-| Data Scientist | https://resume.ampersite.com/#data |
-| AI Research | https://resume.ampersite.com/#research |
-
-## Q&A assistant
-
-Recruiters can ask about skills, projects, research, education, and contact details. Every answer is written from the resume, and each one links to the resume section it came from. Questions the resume doesn't cover, such as salary or sponsorship, are sent to email so the assistant never guesses.
+- What I do: AI engineering, AI research, and data science
+- Projects: coding agent with an agent-skills component, AI test-generation agent, distributed graph analytics and text classification on Spark, and AmperDock
+- Research: layered agentic AI workflows for human-centric software development
+- Résumé: experience, skills, education, and honors, with a downloadable PDF
+- Contact, with an assistant that answers only from the resume and links to the section each answer came from
 
 ## Built with
 
-Plain HTML, CSS, and JavaScript in a single file (`index.html`), with no build step and no dependencies beyond Google Fonts. It includes light and dark mode, a mobile layout, and print styles.
+Plain HTML, CSS, and JavaScript in a single `index.html`, with self-hosted fonts in `fonts/` (Cormorant Garamond, Inter, and IBM Plex Mono, all under the SIL Open Font License). No build step and no third-party requests. Works on desktop and phone.
